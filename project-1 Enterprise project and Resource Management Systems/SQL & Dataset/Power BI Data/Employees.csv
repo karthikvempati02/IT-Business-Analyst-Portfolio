@@ -1,0 +1,9 @@
+EmployeeID,FirstName,LastName,Email,Department,JobTitle,AvailabilityStatus,ManagerID
+201,John,Smith,john.smith@example.com,IT,"Project Manager",Assigned,
+202,Sarah,Johnson,sarah.johnson@example.com,IT,"Project Manager",Assigned,
+203,Michael,Brown,michael.brown@example.com,IT,"Project Manager",Assigned,
+204,David,Wilson,david.wilson@example.com,Development,"Software Developer",Available,201
+205,Emily,Davis,emily.davis@example.com,QA,"QA Analyst",Available,202
+206,Robert,Miller,robert.miller@example.com,Development,"Software Developer",Assigned,201
+207,Jessica,Taylor,jessica.taylor@example.com,HR,"HR Specialist",Available,
+208,Daniel,Anderson,daniel.anderson@example.com,Development,"Software Developer",Unavailable,203

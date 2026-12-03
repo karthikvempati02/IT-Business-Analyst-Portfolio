@@ -1,0 +1,9 @@
+TaskID,ProjectID,TaskName,Description,AssignedTo,StartDate,DueDate,Status,CompletionPercentage
+401,101,"Requirements Gathering","Collect and document business requirements",204,2026-12-01,2026-12-05,Completed,100
+402,101,"Requirements Documentation","Prepare the business requirements document",205,2026-12-03,2026-12-10,"In Progress",60
+403,101,"Database Design","Design the relational database structure",204,2026-12-06,2026-12-15,"In Progress",40
+404,102,"CRM Requirements Analysis","Analyze current CRM functionality",206,2026-12-05,2026-12-12,Completed,100
+405,102,"CRM Interface Design","Prepare the enhanced CRM interface design",206,2026-12-10,2026-12-20,"In Progress",50
+406,103,"HR Portal Planning","Define HR portal requirements and scope",207,2026-12-10,2026-12-18,"Not Started",0
+407,104,"Mobile App Development","Develop the core mobile application",208,2026-11-15,2026-12-20,"In Progress",30
+408,105,"Website Redesign Review","Review and finalize website redesign",204,2026-10-01,2026-11-25,Completed,100

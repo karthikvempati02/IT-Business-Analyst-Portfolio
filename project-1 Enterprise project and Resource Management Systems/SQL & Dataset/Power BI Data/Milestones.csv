@@ -1,0 +1,8 @@
+MilestoneID,ProjectID,MilestoneName,Description,DueDate,Status
+501,101,"Requirements Review","Review and approve project requirements",2026-12-20,"Not Started"
+502,101,"Database Design Approval","Review and approve database design",2026-12-25,"Not Started"
+503,102,"CRM Requirements Approval","Approve CRM enhancement requirements",2026-12-15,Completed
+504,102,"CRM Development Completion","Complete CRM enhancement development",2027-01-15,"In Progress"
+505,103,"HR Portal Design Approval","Approve HR portal design",2027-01-05,"Not Started"
+506,104,"Mobile App Testing","Complete mobile application testing",2027-01-20,"Not Started"
+507,105,"Website Redesign Completion","Complete the website redesign",2026-11-30,Completed

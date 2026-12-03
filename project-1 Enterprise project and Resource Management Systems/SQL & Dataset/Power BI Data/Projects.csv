@@ -1,0 +1,6 @@
+ProjectID,ProjectName,Description,StartDate,EndDate,Status,Budget,ManagerID
+101,"EPRMS Implementation","Enterprise project and resource management system implementation",2026-12-01,2027-03-10,"In Progress",50000,201
+102,"CRM Enhancement","Customer relationship management system enhancement",2026-12-05,2027-04-15,"In Progress",30000,202
+103,"HR Portal Development","Internal employee self-service portal development",2026-12-10,2027-05-20,Planning,40000,201
+104,"Mobile Application","Development of a company mobile application",2026-11-15,2027-02-28,"In Progress",70000,203
+105,"Website Redesign","Corporate website redesign and modernization",2026-10-01,2026-11-30,Overdue,20000,202
